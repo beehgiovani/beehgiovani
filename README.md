@@ -11,6 +11,9 @@ Desenvolvo APIs e automações de dados, com aplicações web e Android para col
 ### [Pipeline de Dados Territoriais](https://github.com/beehgiovani/pipeline-dados-territoriais) · Python, SQLite, Leaflet
 Processei **233.377 cadastros imobiliários públicos de Mogi das Cruzes** no recorte de 2024. Implementei retomada da coleta com checkpoints em SQLite, normalização dos dados e uma interface de conferência em mapa. As referências espaciais são aproximadas; o recorte não é um cadastro oficial atualizado.
 
+### [E-commerce e gestão multicanal — case técnico](cases/ecommerce-varejo-farmaceutico.md) · React, TypeScript, PostgreSQL, Supabase
+Desenvolvimento de vitrine, painel administrativo e integrações de um varejo farmacêutico. O case anonimizado detalha a arquitetura, a separação entre catálogo e ofertas por canal, autorização, decisões de integração e testes de regressão. O projeto original permanece privado.
+
 ### [FarmaDelivery](https://github.com/beehgiovani/FarmaDelivery) · TypeScript, Fastify, React, Kotlin
 Modelei um fluxo de entregas de farmácia em um monorepo: API REST, painel administrativo e clientes Android e PWA com contratos compartilhados. O MVP técnico registra eventos do ciclo da entrega para preservar o histórico. Ainda não foi homologado em operação comercial.
 
