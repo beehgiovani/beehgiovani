@@ -14,8 +14,8 @@ Processei **233.377 cadastros imobiliários públicos de Mogi das Cruzes** no re
 ### [FarmaDelivery](https://github.com/beehgiovani/FarmaDelivery) · TypeScript, Fastify, React, Kotlin
 Modelei um fluxo de entregas de farmácia em um monorepo: API REST, painel administrativo e clientes Android e PWA com contratos compartilhados. O MVP técnico registra eventos do ciclo da entrega para preservar o histórico. Ainda não foi homologado em operação comercial.
 
-### [Lúmen](https://github.com/beehgiovani/lumen) · Kotlin, Compose, CameraX, MediaPipe
-Protótipo Android de desenho por gestos. A câmera captura o movimento e o MediaPipe roda no dispositivo; a aplicação transforma os pontos detectados em traços no canvas. O protótipo ainda não foi validado ponta a ponta em dispositivo.
+### [Carteado BR](https://github.com/beehgiovani/CachetaBuraco) · Kotlin, Jetpack Compose
+Aplicativo Android de Cacheta, Buraco e Tranca com motor de regras compartilhado. Os modos local e contra a máquina estão implementados; o modo online segue em beta.
 
 ## Tecnologias
 
@@ -26,15 +26,17 @@ Protótipo Android de desenho por gestos. A câmera captura o movimento e o Medi
 | Interfaces | React, Kotlin, Jetpack Compose |
 | Desenvolvimento | Git, testes automatizados e documentação técnica |
 
-No [portfólio](https://brunodevs.com/) também apresento os projetos Guarujá Interativo, CRM imobiliário e e-commerce. Em Android, veja o [Carteado BR](https://github.com/beehgiovani/CachetaBuraco), MVP de jogo de cartas em Kotlin e Compose.
+No [portfólio](https://brunodevs.com/) também apresento os projetos Guarujá Interativo, CRM imobiliário e e-commerce.
 
 <details>
-<summary>Formação, experiência e cursos</summary>
+<summary>Formação, experiência, cursos e experimentos</summary>
 
 - **FMU:** Tecnólogo em Análise e Desenvolvimento de Sistemas, em andamento.
 - **Projetos independentes:** automação, dados, aplicações web e Android.
 - **Colaboração pontual com a Agili (2024):** automações, manutenção de código e integrações.
 - **Idiomas:** português nativo; inglês básico, com leitura técnica.
+
+**Experimento pausado:** [Lúmen](https://github.com/beehgiovani/lumen), protótipo Android de desenho por gestos com Kotlin, CameraX e MediaPipe. Ainda sem validação ponta a ponta em dispositivo.
 
 **Cursos selecionados**
 
