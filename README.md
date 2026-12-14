@@ -1,40 +1,42 @@
 # Bruno Giovani
 
-Estudante de **Análise e Desenvolvimento de Sistemas na FMU** (EaD, conclusão prevista para julho de 2028) e desenvolvedor de software em início de carreira. Atualmente sem vínculo empregatício, desenvolvo projetos pessoais independentes e busco estágio em desenvolvimento, dados, automação ou IA aplicada; também considero posições júnior compatíveis com minha experiência prática.
+**Desenvolvimento backend · Python, dados e GIS**
 
-Em cada projeto, procuro deixar claro o que o código demonstra, o estágio atual e o que ainda precisa de validação. Projeto demonstrativo não significa operação comercial em produção.
+Desenvolvo APIs e automações de dados, com aplicações web e Android para colocar essas soluções em uso. Curso Análise e Desenvolvimento de Sistemas na FMU e busco oportunidades de **estágio ou júnior** em backend, dados e automação.
 
-## Áreas e tecnologias
+[Portfólio e currículos](https://brunodevs.com/) · [LinkedIn](https://www.linkedin.com/in/beehgiovani/)
 
-- **Python, dados e automação:** Python, requests, pandas, SQLite, SQL básico, organização e rastreabilidade de dados.
-- **GIS:** GeoJSON, Leaflet, PostGIS, serviços geoespaciais e visualização de dados territoriais.
-- **Web e APIs:** React, TypeScript, JavaScript, Node.js, Fastify, APIs REST, PostgreSQL, Supabase, autenticação e RLS.
-- **Android:** Kotlin, Jetpack Compose, Coroutines/Flow, persistência local e integrações HTTP.
-- **Visão computacional:** experimentação local com CameraX e MediaPipe em um protótipo Android.
+## Projetos para conhecer meu trabalho
 
-## Projetos em destaque
+### [Pipeline de Dados Territoriais](https://github.com/beehgiovani/pipeline-dados-territoriais) · Python, SQLite, Leaflet
+Processei **233.377 cadastros imobiliários públicos de Mogi das Cruzes** no recorte de 2024. Implementei retomada da coleta com checkpoints em SQLite, normalização dos dados e uma interface de conferência em mapa. As referências espaciais são aproximadas; o recorte não é um cadastro oficial atualizado.
 
-| Projeto | O que demonstra | Estado informado |
-|---|---|---|
-| [Pipeline de dados territoriais](https://github.com/beehgiovani/pipeline-dados-territoriais) | Python, SQLite, coleta retomável, normalização e mapa local | Recorte público de Mogi de 2024 processado; em Itanhaém, somente a camada pública de arruamento está identificada. Os dados não são certidões nem registros oficiais. |
-| [Enjoy Guarujá — CRM imobiliário](https://brunodevs.com) | React, TypeScript, Supabase, PostgreSQL, Auth e RLS | Interface do CRM exige login da equipe; mudanças recentes do cadastro ainda aguardam publicação e QA autenticado. |
-| [Drogaria Santo Antônio — e-commerce](https://brunodevs.com) | React, TypeScript, catálogo, carrinho e ferramentas administrativas | Catálogo e interface demonstráveis; criação de pedidos e cobranças depende de confirmação do fluxo no servidor. |
-| [FarmaDelivery](https://github.com/beehgiovani/FarmaDelivery) | API, painel web, PWA e Android com contratos compartilhados | MVP técnico; não representa operação comercial validada. |
-| [Guarujá Interativo](https://guarujainterativo.com.br) | GIS web, busca e visualização de dados territoriais | Aplicação publicada; o código-fonte e as bases de trabalho não são públicos. |
-| [Carteado BR](https://github.com/beehgiovani/CachetaBuraco) | Kotlin, Compose, motor de regras e sincronização | MVP Android; o modo online continua beta e a publicação em loja não foi concluída. |
-| [Lúmen](https://github.com/beehgiovani/lumen) | Kotlin, Compose, CameraX e MediaPipe | Protótipo técnico pausado; ainda sem validação ponta a ponta em dispositivo. |
+### [FarmaDelivery](https://github.com/beehgiovani/FarmaDelivery) · TypeScript, Fastify, React, Kotlin
+Modelei um fluxo de entregas de farmácia em um monorepo: API REST, painel administrativo e clientes Android e PWA com contratos compartilhados. O MVP técnico registra eventos do ciclo da entrega para preservar o histórico. Ainda não foi homologado em operação comercial.
 
-Os casos web do CRM e da Drogaria estão documentados no [portfólio](https://brunodevs.com); seus repositórios não estão disponíveis publicamente neste perfil.
+### [Lúmen](https://github.com/beehgiovani/lumen) · Kotlin, Compose, CameraX, MediaPipe
+Protótipo Android de desenho por gestos. A câmera captura o movimento e o MediaPipe roda no dispositivo; a aplicação transforma os pontos detectados em traços no canvas. O protótipo ainda não foi validado ponta a ponta em dispositivo.
 
-## Experiência e formação
+## Tecnologias
 
-- **Projetos pessoais de software** — desenvolvimento independente, com foco em automação, dados e aplicações web e mobile.
-- **Colaboração pontual | Agili** — 2024; apoio em automações, manutenção de código e integrações, em escopo concluído.
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas | FMU** — EaD, em curso; conclusão prevista para julho de 2028.
+| Frente | Ferramentas |
+| --- | --- |
+| Backend e integrações | Node.js, TypeScript, Fastify, APIs REST, PostgreSQL, Supabase |
+| Dados e geoprocessamento | Python, pandas, SQLite, Leaflet, GeoJSON, PostGIS |
+| Interfaces | React, Kotlin, Jetpack Compose |
+| Desenvolvimento | Git, testes automatizados e documentação técnica |
 
-**Idiomas:** português nativo; inglês básico, com leitura técnica e fala e escrita limitadas.
+No [portfólio](https://brunodevs.com/) também apresento os projetos Guarujá Interativo, CRM imobiliário e e-commerce. Em Android, veja o [Carteado BR](https://github.com/beehgiovani/CachetaBuraco), MVP de jogo de cartas em Kotlin e Compose.
 
-## Certificações selecionadas
+<details>
+<summary>Formação, experiência e cursos</summary>
+
+- **FMU:** Tecnólogo em Análise e Desenvolvimento de Sistemas, em andamento.
+- **Projetos independentes:** automação, dados, aplicações web e Android.
+- **Colaboração pontual com a Agili (2024):** automações, manutenção de código e integrações.
+- **Idiomas:** português nativo; inglês básico, com leitura técnica.
+
+**Cursos selecionados**
 
 - [Python para Dados: trabalhando com funções, estruturas de dados e exceções](https://cursos.alura.com.br/user/brunogp-corretor/course/python-data-science-funcoes-estruturas-dados-excecoes/certificate) — Alura · 25/04/2026 · 8 h
 - [Python: aplicando a Orientação a Objetos](https://cursos.alura.com.br/user/brunogp-corretor/course/python-aplicando-orientacao-objetos/certificate) — Alura · 25/04/2026 · 6 h
@@ -43,10 +45,4 @@ Os casos web do CRM e da Drogaria estão documentados no [portfólio](https://br
 - [Git e GitHub: dominando controle de versão de código](https://cursos.alura.com.br/user/brunogp-corretor/course/git-github-dominando-controle-versao-codigo/certificate) — Alura · 23/04/2026 · 8 h
 - **Power BI** — Santander Open Academy · 25/03/2026 · 8 h
 
-## Contato e currículos
-
-- [Portfólio e currículos em português e inglês](https://brunodevs.com)
-- [LinkedIn](https://www.linkedin.com/in/beehgiovani/)
-- [GitHub](https://github.com/beehgiovani)
-
-> As descrições e os limites técnicos ficam no README de cada repositório. Credenciais, dados pessoais e bases de trabalho não fazem parte dos projetos públicos.
+</details>
