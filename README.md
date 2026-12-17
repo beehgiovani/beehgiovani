@@ -20,6 +20,12 @@ Modelei um fluxo de entregas de farmácia em um monorepo: API REST, painel admin
 ### [Carteado BR](https://github.com/beehgiovani/CachetaBuraco) · Kotlin, Jetpack Compose
 Aplicativo Android de Cacheta, Buraco e Tranca com motor de regras compartilhado. Os modos local e contra a máquina estão implementados; o modo online segue em beta.
 
+## Notas técnicas
+
+- [Checkpoints em pipelines de dados: como validar uma retomada](posts/2026-12-17-checkpoints-em-pipelines.md)
+- [Entregas: por que guardar o histórico além do status](posts/2026-12-17-entregas-estado-e-historico.md)
+- [Carteado BR: separar as regras da forma de jogar](posts/2026-12-17-carteado-regras-e-conexao.md)
+
 ## Tecnologias
 
 | Frente | Ferramentas |
